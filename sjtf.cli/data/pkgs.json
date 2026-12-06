@@ -1480,6 +1480,29 @@
     },
     "fetch_source": "github"
   },
+  "zvm": {
+    "description": "Zig Version Manager (zvm) is a tool for managing your Zig installs",
+    "repo": "tristanisham/zvm",
+    "fetch_asset": {
+      "arch": {
+        "windows": {
+          "x86_64": {
+            "file": "^(?=.*windows)(?=.*amd64).*\\.zip$",
+            "type": "portable-compressed-archive"
+          }
+        }
+      }
+    },
+    "pkg_install_relative_dir": "langs/zvm/bin",
+    "shim": {
+      "windows": {
+        "symlink": {
+          "zvm.exe": "zvm.exe"
+        }
+      }
+    },
+    "fetch_source": "github"
+  },
   "copyq": {
     "description": "an advanced clipboard manager with powerful editing and scripting features.",
     "repo": "hluk/CopyQ",
